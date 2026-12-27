@@ -1,9 +1,9 @@
 {
-  "versionCode": 59,
-  "versionName": "1.0.58",
-  "apkUrl": "https://github.com/muktar825082-sys/INARA-Updates/releases/download/v1.0.58/INARA.apk",
-  "sha256": "ee73e237f7307bb0058a389f24fd42f5957c5da6407979be775f0fb9e5344db0",
-  "size": 116902067,
-  "releaseNotes": "• Fixed the Update Dialog layout: hero, title, version, notes and buttons no longer overlap\n• Update Now and Later are now separate, properly spaced full-width buttons\n• Responsive scrolling on small screens and large accessibility font sizes\n• Existing OTA download, SHA-256 verification and in-place installation logic preserved",
+  "versionCode": 60,
+  "versionName": "1.0.59",
+  "apkUrl": "https://github.com/muktar825082-sys/INARA-Updates/releases/download/v1.0.59/INARA.apk",
+  "sha256": "2a79923645770ce0d828f024e484e5db6453d111c153dab6ea8ae31a059406e2",
+  "size": 116938931,
+  "releaseNotes": "• Clay Surface Style fully implemented app-wide with real layered 3D clay rendering (not static images): soft bottom-right elevation shadows, top-left light halo, inner bevel rim, volume sheen and pressed clay sink\n• Clay surfaces now applied to cards/tiles, buttons and primary actions, nav bars and the floating mic button, search and icon buttons, settings cards, dialogs, chat bubbles and the Theme Settings option tiles\n• Clay works with all nine Theme Presets (light and dark) with consistent top-left lighting, puffy rounded shapes and touch press feedback; Flat, Glass and Soft surface styles remain independent and unchanged\n• Theme Settings Clay visuals match the reference: raised white clay cards and pills, vivid blue gradient selected pills with white text/checkmarks, raised circular back/bell buttons and soft light-blue canvas\n• Fresh installs start with Clay Day + Clay default and persist permanently; existing users keep their saved theme, surface, corner and font preferences untouched\n• Theme Settings keeps the 9 single-column theme rows with split preview pills, text size/font controls, 2×2 Surface Style and Corner Style cards, reset card and info note\n• All nine theme palettes and descriptions refined: Clay Navy, Clay Day, Midnight, Obsidian, Nocturne, Ember, Abyss, Rosewood and Daylight\n• Corner Style (Nukeele, Halke gol, Gol, Takiye jaise) and Advanced/Appearance settings follow the active theme and corner selection app-wide\n• Existing Neural Core, OTA update, voice and all other features unchanged",
   "minSdk": 26
 }
