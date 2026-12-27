@@ -1,0 +1,9 @@
+{
+  "versionCode": 57,
+  "versionName": "1.0.56",
+  "apkUrl": "https://github.com/muktar825082-sys/INARA-Updates/releases/download/v1.0.56/INARA.apk",
+  "sha256": "36941c36cb01247be788ef4504b56d96905b3b82aab71a4051c6b4e87812d1ad",
+  "size": 116885683,
+  "releaseNotes": "• Added central OTA updates from GitHub Releases\n• Secure APK SHA-256, package, version and signer verification\n• \"Check for Update\" in Settings below Update History",
+  "minSdk": 26
+}
