@@ -1,9 +1,9 @@
 {
-  "versionCode": 58,
-  "versionName": "1.0.57",
-  "apkUrl": "https://github.com/muktar825082-sys/INARA-Updates/releases/download/v1.0.57/INARA.apk",
-  "sha256": "a4f4ad2b3fc5fe1d72b394ed2abb7b59659bb52685a1ade653e2ffa4f819c156",
+  "versionCode": 59,
+  "versionName": "1.0.58",
+  "apkUrl": "https://github.com/muktar825082-sys/INARA-Updates/releases/download/v1.0.58/INARA.apk",
+  "sha256": "ee73e237f7307bb0058a389f24fd42f5957c5da6407979be775f0fb9e5344db0",
   "size": 116902067,
-  "releaseNotes": "• New \"App Update\" screen in the sidebar\n• Check, download and install INARA updates from one place\n• Reuses the secure OTA system: HTTPS, SHA-256, package and signing-key verification\n• Android's own installer with your confirmation; data stays intact",
+  "releaseNotes": "• Fixed the Update Dialog layout: hero, title, version, notes and buttons no longer overlap\n• Update Now and Later are now separate, properly spaced full-width buttons\n• Responsive scrolling on small screens and large accessibility font sizes\n• Existing OTA download, SHA-256 verification and in-place installation logic preserved",
   "minSdk": 26
 }
